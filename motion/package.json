@@ -1,0 +1,9 @@
+{
+  "name": "regen-organic-game-motion",
+  "private": true,
+  "type": "module",
+  "description": "큰 화면 위 모션 연출(Motion Canvas). 지은 결과 한 파일을 ../public/vendor/motion.js 로 커밋한다 — 서버·배포에는 빌드가 없다.",
+  "scripts": { "build": "bash build.sh" },
+  "dependencies": { "@motion-canvas/2d": "3.17.2", "@motion-canvas/core": "3.17.2" },
+  "devDependencies": { "@motion-canvas/ui": "3.17.2", "@motion-canvas/vite-plugin": "3.17.2", "typescript": "^5.4.0", "vite": "^4.5.0" }
+}

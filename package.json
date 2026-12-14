@@ -1,0 +1,12 @@
+{
+  "name": "regen-organic-game",
+  "version": "1.0.0",
+  "description": "재생유기농업과 한마당 — 행사용 멀티플레이어 게임 서버(눈치게임·돌 굴리기·구슬 레이스·무궁화 꽃·투표)",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.23.1"
+  }
+}
